@@ -11,9 +11,9 @@ public class Main {
 
         KvService kvService = new KvService(targetFile);   // single time when application starts
 
-        System.out.println(kvService.get("Docker"));
-        System.out.println(kvService.get("GraphQL"));
-        System.out.println(kvService.get("DevOps"));
+        System.out.println(kvService.get("docker"));
+        System.out.println(kvService.get("graphql"));
+        System.out.println(kvService.get("devops"));
 
     }
 }
