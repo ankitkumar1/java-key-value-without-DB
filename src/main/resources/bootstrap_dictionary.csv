@@ -1,0 +1,100 @@
+Redis,An in-memory key-value data store used as a high-performance database cache and message broker
+Kafka,A distributed event streaming platform used for building real-time data pipelines and streaming applications
+S3,Simple Storage Service a highly scalable object storage service provided by AWS for storing files and data
+Docker,A platform that uses containerization to package an application and its dependencies into a single container
+Kubernetes,An open-source container orchestration platform for automating the deployment scaling and management of containerized apps
+Git,A distributed version control system used to track changes in source code during software development
+CI/CD,Continuous Integration and Continuous Deployment a set of practices that automate the building testing and deployment of code
+Microservices,An architectural style that structures an application as a collection of small loosely coupled and independently deployable services
+API,Application Programming Interface a set of protocols and tools that allow different software applications to communicate with each other
+JSON,JavaScript Object Notation a lightweight data-interchange format that is easy for humans to read and write and easy for machines to parse
+GraphQL,A query language for APIs that allows clients to request exactly the data they need and nothing more
+gRPC,A high-performance open-source universal RPC framework developed by Google for efficient inter-service communication
+Load Balancer,A device or software that distributes network traffic across multiple servers to prevent overload and ensure high availability
+DNS,Domain Name System the decentralized naming system used to resolve human-readable domain names into machine-readable IP addresses
+CDN,Content Delivery Network a geographically distributed network of proxy servers used to deliver web content faster to users
+JWT,JSON Web Token a compact and self-contained way for securely transmitting information between parties as a JSON object
+OAuth,An open standard authorization framework that allows third-party applications to grant limited access to user accounts safely
+EC2,Elastic Compute Cloud a web service by AWS that provides secure resizable compute capacity in the cloud as virtual servers
+Lambda,An AWS serverless computing platform that executes code in response to events and automatically manages the underlying compute resources
+Terraform,An open-source infrastructure-as-code software tool created by HashiCorp for building changing and versioning infrastructure safely
+Ansible,An open-source automation tool used for IT tasks such as configuration management application deployment and intra-service orchestration
+Jenkins,An open-source automation server that helps developers build test and deploy their software as part of a CI/CD pipeline
+Prometheus,An open-source systems monitoring and alerting toolkit originally built at SoundCloud for collecting time-series metrics
+Grafana,"A multi-platform open-source analytics and interactive visualization web application that provides charts and graphs for metrics"
+ELK Stack,A collection of three open-source tools Elasticsearch Logstash and Kibana used for searching analyzing and visualizing log data
+SQL,Structured Query Language a standard language used to manage manipulate and query relational databases
+NoSQL,A broad class of database management systems that differ from classic relational databases by not using a fixed schema or SQL queries
+MongoDB,A popular source-available document-oriented NoSQL database program that uses JSON-like documents with optional schemas
+PostgreSQL,A powerful open-source object-relational database system known for its reliability feature robustness and performance
+MySQL,An open-source relational database management system based on SQL widely used for web applications
+DynamoDB,A fully managed proprietary NoSQL database service offered by Amazon Web Services that supports key-value and document data structures
+Cassandra,An open-source distributed NoSQL database management system designed to handle large amounts of data across many commodity servers
+Hadoop,An open-source framework that allows for the distributed processing of large data sets across clusters of computers
+Spark,An open-source distributed general-purpose cluster-computing framework used for big data processing and machine learning analytics
+Serverless,A cloud computing execution model where the cloud provider allocates machine resources on-demand taking care of the servers behind the scenes
+SaaS,Software as a Service a cloud-based software delivery model where applications are hosted by a provider and accessed over the internet
+PaaS,Platform as a Service a cloud computing model where a third-party provider delivers hardware and software tools to users over the internet
+IaaS,Infrastructure as a Service a form of cloud computing that provides virtualized computing resources over the internet on-demand
+DevOps,A set of practices that combines software development and IT operations to shorten the systems development life cycle and provide continuous delivery
+Agile,A project management and software development methodology centered around iterative development collaboration and adaptability
+Scrum,An Agile framework for managing work with an emphasis on software development utilizing short cycles called sprints
+GitOps,A set of practices to manage infrastructure and application configurations using Git as the single source of truth
+Linux,An open-source Unix-like operating system kernel that serves as the foundation for many enterprise operating systems servers and Android
+Bash,A Unix shell and command language written by Brian Fox for the GNU Project as a free software replacement for the Bourne shell
+SSH,Secure Shell a cryptographic network protocol for operating network services securely over an unsecured network widely used for remote command lines
+SSL/TLS,Cryptographic protocols designed to provide communications security over a computer network widely used to secure websites via HTTPS
+HTTPS,Hypertext Transfer Protocol Secure an extension of HTTP used for secure communication over a computer network by encrypting data with TLS
+CORS,Cross-Origin Resource Sharing a mechanism that allows restricted resources on a web page to be requested from another domain outside the domain
+REST,Representational State Transfer an architectural style for providing standards between computer systems on the web making it easier to communicate
+Webhook,A method of altering or augmenting the behavior of a web page or application with custom callbacks triggered by specific events
+Message Queue,A component used in software architecture for asynchronous inter-process communication storing messages until they are processed by a consumer
+RabbitMQ,An open-source message-broker software that originally implemented the Advanced Message Queuing Protocol and was later extended
+ActiveMQ,An open-source multi-protocol Java-based message broker created by Apache that supports various cross-language clients
+Cron Job,A time-based job scheduler in Unix-like computer operating systems used to set up commands or scripts to run automatically at fixed times
+Daemon,A computer program that runs as a background process rather than being under the direct control of an interactive user
+IPC,Inter-Process Communication a set of programming interfaces that allow a development framework to share data among multiple threads or processes
+Mutex,Mutual Exclusion a concurrency control property used in programming to prevent race conditions by ensuring only one thread accesses a resource
+Race Condition,A flaw in a concurrent system where the output is dependent on the sequence or timing of uncontrollable events causing bugs
+Deadlock,A situation in concurrent programming where two or more processes are unable to proceed because each is waiting for the other to release a resource
+SDK,Software Development Kit a collection of software development tools in one installable package used to build applications for a specific platform
+IDE,Integrated Development Environment a software application that provides comprehensive facilities to computer programmers for software development
+Lint,A static code analysis tool used to flag programming errors bugs stylistic errors and suspicious constructs in source code
+Unit Test,A level of software testing where individual units or components of a software application are tested in isolation to ensure correctness
+Integration Test,A phase in software testing where individual software modules are combined and tested together as a group to evaluate interactions
+E2E Test,End-to-End testing a methodology used to test whether the flow of an application from start to finish is behaving as expected
+TDD,Test-Driven Development a software development process relying on software requirements being converted to test cases before code is written
+BDD,Behavior-Driven Development an Agile software development process that encourages collaboration among developers QA and business participants
+SLA,Service Level Agreement a commitment between a service provider and a client regarding service serviceability quality and responsibilities
+SLO,Service Level Objective a key element of a service level agreement between a service provider and a customer that targets a specific metric
+SLI,Service Level Indicator a quantifiable measure of the service quality provided by a service provider to a customer such as latency or error rate
+DR,Disaster Recovery a set of policies tools and procedures to enable the recovery or continuation of vital technology infrastructure after a disaster
+RPO,Recovery Point Objective the maximum targeted period in which data might be lost from an IT service due to a major incident
+RTO,Recovery Time Objective the targeted duration of time and a service level within which a business process must be restored after a disaster
+Blue-Green Deployment,A deployment technique that reduces downtime and risk by running two identical production environments only one of which is live at any time
+Canary Deployment,A deployment pattern that rolls out a software change to a small subset of users first to test stability before rolling it out to everyone
+Feature Flag,A software engineering technique that allows developers to turn specific features of an application on or off dynamically at runtime
+IAM,Identity and Access Management a framework of business processes policies and technologies that facilitates the management of electronic identities
+RBAC,Role-Based Access Control an approach to restricting system access to authorized users based on their specific organizational role
+ABAC,Attribute-Based Access Control an authorization model that evaluates attributes rather than roles to determine access permissions
+XSS,Cross-Site Scripting a type of security vulnerability typically found in web applications that enables attackers to inject malicious client-side scripts
+CSRF,Cross-Site Request Forgery a malicious exploit of a website where unauthorized commands are submitted from a user that the web application trusts
+SQL Injection,A code injection technique used to attack data-driven applications in which malicious SQL statements are inserted into entry fields for execution
+DDOS,Distributed Denial of Service a cyberattack in which the perpetrator seeks to make a machine or network resource unavailable by disrupting services
+WAF,Web Application Firewall a specific form of application firewall that filters monitors and blocks HTTP traffic to and from a web application
+VPC,Virtual Private Cloud an on-demand configurable pool of shared computing resources allocated within a public cloud environment providing isolation
+Subnet,A logical subdivision of an IP network used to divide a large network into smaller more manageable and secure network segments
+Gateway,A piece of networking hardware or software used in telecommunications for telecommunication networks that allows data to flow from one discrete network to another
+NAT,Network Address Translation a method of mapping an IP address space into another by modifying network address information in IP packet headers
+Proxy Server,A server application or appliance that acts as an intermediary for requests from clients seeking resources from servers that provide those resources
+Reverse Proxy,A type of proxy server that retrieves resources on behalf of a client from one or more servers appearing to the client as the origin server
+IP Address,Internet Protocol address a numerical label assigned to each device connected to a computer network that uses the Internet Protocol for communication
+MAC Address,Media Access Control address a unique identifier assigned to a network interface controller for use as a network address in communications within a network segment
+Port,A communication endpoint in an operating system used to map incoming data packets to a specific process or service network application
+OSI Model,Open Systems Interconnection model a conceptual framework that characterizes and standardizes the communication functions of a telecommunication system into seven layers
+TCP,Transmission Control Protocol one of the main protocols of the Internet protocol suite that provides reliable ordered and error-checked delivery of stream data
+UDP,User Datagram Protocol a core communication protocol of the Internet protocol suite that offers low-latency loss-tolerant connections for time-sensitive tasks
+Websocket,A computer communications protocol providing full-duplex communication channels over a single long-lived TCP connection
+MVC,Model-View-Controller a software architectural pattern commonly used for developing user interfaces that divides the program logic into three interconnected elements
+ORM,Object-Relational Mapping a programming technique for converting data between incompatible type systems in object-oriented programming languages and relational databases
+SPA,Single Page Application a web application or website that interacts with the user by dynamically rewriting the current web page rather than loading entire new pages

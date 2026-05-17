@@ -1,0 +1,3 @@
+Redis,A data store used as a database cache message broker and streaming engine
+Celery,An asynchronous task queue or job queue based on distributed message passing
+Kubectl,A command-line tool used to run commands against Kubernetes clusters for deploying and managing applications
